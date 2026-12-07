@@ -1,0 +1,5 @@
+homepage: "https://dugadigital.com"
+documentation: "https://github.com/duga-dan/gtm-template-firestore-mcid-reader#readme"
+versions:
+  - sha: 375af37817ce74e8acf34cd7b46215bad18d6b77
+    changeNotes: Initial release.
