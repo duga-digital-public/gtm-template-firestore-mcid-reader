@@ -1,8 +1,18 @@
 # Firestore MCID Reader
 
-A server-side Google Tag Manager template from Duga Digital.
+A server-side Google Tag Manager variable from Duga Digital.
 
-Documentation still to be written. This template has not yet been reviewed for the Community Template Gallery.
+## How it works
+
+For each item in `ecommerce.items`, the variable builds an `idvariant` key from the item ID and variant (for example `123-red`). It looks up the Firestore document with that `idvariant` and returns a JSON string of the matches:
+
+```json
+[{"idvariant": "123-red", "mcid": "MERCH-1"}]
+```
+
+It returns `null` when nothing matches. Use the output as the **Merchant product ID map** in the [Data Manager API Conversions tag](https://github.com/duga-digital-public/gtm-template-dm-api-conversions).
+
+The item ID, item variant and merchant ID field names can be changed in the template; they default to `item_id`, `item_variant` and `mcid`.
 
 ## Setup
 
